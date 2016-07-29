@@ -6,7 +6,7 @@ Use the below methods to access the properties:
 
 `mui.getChildWidgetProperty("name_of_parent_widget", "property_name")`
 
-### Circle Button
+### Circle Button - newCircleButton(...)
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -14,9 +14,25 @@ Use the below methods to access the properties:
 | `text`| Text of the button |
 | `layer_1` | Layer background of the button and base color
 
-### IconButton Button
+### Icon Button - newIconButton(...)
 
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
 | `icon`| Icon of the button from the material font |
+
+### Radio Button - newRadioButton(...)
+
+| Property        | Short Description  |
+| ------------- | -----|
+| `object`| Base object to move the button by coordinate x, y|
+| `icon`| Icon of the button from the material font |
+| `label`| Text of button |
+
+### Rect Button - newRectButton(...)
+
+| Property        | Short Description  |
+| ------------- | -----|
+| `object`| Base object to move the button by coordinate x, y|
+| `icon`| Icon of the button from the material font |
+| `label`| Text of button |
