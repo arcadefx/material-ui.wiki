@@ -31,6 +31,23 @@ Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 ### Icon Button - newIconButton(...)
 Code snippet
 
+    mui.newIconButton({
+        name = "plus",
+        text = "help",
+        width = mui.getScaleVal(50),
+        height = mui.getScaleVal(50),
+        x = mui.getScaleVal(60),
+        y = mui.getScaleVal(40),
+        font = "MaterialIcons-Regular.ttf",
+        textColor = { 0.25, 0.75, 1, 1 },
+        textAlign = "center",
+        callBack = mui.actionSwitchScene,
+        callBackData = {
+            sceneDestination = "onboard", -- this is another scene file to go to minus the .lua
+            sceneTransitionColor = { 0.08, 0.9, 0.31 }
+        }
+    })
+
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
