@@ -113,8 +113,6 @@ Code snippet
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
 For the *individual panel buttons* use:
-M.getChildWidgetProperty(parentWidgetName, propertyName, index)
-
 ### Properties for the buttons
 
 | Property        | Short Description  |
@@ -124,6 +122,7 @@ M.getChildWidgetProperty(parentWidgetName, propertyName, index)
 | `layer_2` | Background of button |
 | `text` | Icon text from material font |
 | `label` | Text content that sits to the right of the icon |
+M.getChildWidgetProperty(parentWidgetName, propertyName, index)
 
 
 ### Toolbar - newToolbar(...)
