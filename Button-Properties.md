@@ -1,5 +1,5 @@
 # Button Properties
-These are for use with the mui.getWidgetProperty() and mui.getChildWidgetProperty() methods.
+These are for use with the **mui.getWidgetProperty()** and **mui.getChildWidgetProperty()** methods.
 
 ### Circle Button
 #### The following are properties that can be used to manipulate the object, text etc for the widget.
