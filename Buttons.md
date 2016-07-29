@@ -50,6 +50,8 @@ Code snippet
         }
     })
 
+### Properties
+
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
@@ -78,6 +80,8 @@ Code snippet
             { key = "Grape", value = "3", isChecked = true }
         }
     })
+
+### Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -109,6 +113,8 @@ Code snippet
         } -- scene fun.lua
     })
 
+### Properties
+
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
@@ -136,6 +142,8 @@ Code snippet
         radius = 10,
         callBack = showDialog
     })
+
+### Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
