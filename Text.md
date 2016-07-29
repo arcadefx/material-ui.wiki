@@ -21,6 +21,8 @@ n/a as it uses the newText properties from Corona's newText.
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
+***
+
 ### Embossed Text based on Corona newEmbossedText - newText(...)
 Code snippet
 
