@@ -1,7 +1,9 @@
 The following are properties that can be used to manipulate the object, text etc for the widget.
 
 Use the below methods to access the properties:
+
 `mui.getWidgetProperty("name_of_widget", "property_name")`
+
 `mui.getChildWidgetProperty("name_of_parent_widget", "property_name")`
 
 ### Circle Button
