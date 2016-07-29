@@ -2,6 +2,7 @@
 `mui.getWidgetProperty("name_of_widget", "property_name")`
 
 ### Circle Button - newCircleButton(...)
+Code snippet
 
     mui.newCircleButton({
         name = "alice-button",
@@ -19,6 +20,7 @@
         callBack = showDatePicker -- do not like wheel picker on native device.
     })
 
+### Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
