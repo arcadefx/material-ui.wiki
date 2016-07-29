@@ -84,12 +84,30 @@ Code snippet
 | `object`| Base object to move the button by coordinate x, y|
 | `icon`| Icon of the button from the material font |
 | `label`| Text of button |
-Get property by `mui.getChildWidgetProperty("name_of_parent_widget", "property_name", <index_number>)` and index_number starts at 1.
+Get property by `mui.getChildWidgetProperty("name_of_parent_widget", "property_name", <index_number>)` and index_number starts at 1.  If I wanted "Cookie" about the index would be a value of 1.
 
 ***
 
 ### Rect Button - newRectButton(...)
 Code snippet
+
+    mui.newRectButton({
+        name = "switchSceneButton",
+        text = "Switch Scene",
+        width = mui.getScaleVal(200),
+        height = mui.getScaleVal(60),
+        x = mui.getScaleVal(160),
+        y = mui.getScaleVal(120),
+        font = native.systemFont,
+        fillColor = { 0.25, 0.75, 1, 1 },
+        textColor = { 1, 1, 1 },
+        touchpoint = true,
+        callBack = mui.actionSwitchScene,
+        callBackData = { 
+            sceneDestination = "fun", -- scene file to go to minus the .lua
+            sceneTransitionColor = { 0, 0.73, 1 }
+        } -- scene fun.lua
+    })
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -102,6 +120,22 @@ Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
 ### Rounded Rect Button - newRoundedRectButton(...)
 Code snippet
+
+    mui.newRoundedRectButton({
+        name = "newDialog",
+        text = "Open Dialog",
+        width = mui.getScaleVal(200),
+        height = mui.getScaleVal(60),
+        x = mui.getScaleVal(160),
+        y = mui.getScaleVal(220),
+        font = native.systemFont,
+        gradientShadowColor1 = { 0.9, 0.9, 0.9, 255 },
+        gradientShadowColor2 = { 0.9, 0.9, 0.9, 0 },
+        gradientDirection = "up",
+        textColor = { 1, 1, 1 },
+        radius = 10,
+        callBack = showDialog
+    })
 
 | Property        | Short Description  |
 | ------------- | -----|
