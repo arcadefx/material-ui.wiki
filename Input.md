@@ -172,7 +172,7 @@ Code snippet
 | `layer_2`| Icon arrow from material font |
 | `layer_3`| Line beneath select box |
 
-Get property by mui.getWidgetProperty("name_of_widget", "property_name", <index_number>) and index_number starts at 1. "Cookie" from above would have the index value of 1.
+Get property by mui.getWidgetProperty("name_of_widget", "property_name")
 
 ### Slider - newSlider(...)
 Code snippet
@@ -214,7 +214,7 @@ Code snippet
 | `layer_2`| Progress indicator |
 | `layer_3`| Draggable circle |
 
-Get property by mui.getWidgetProperty("name_of_widget", "property_name", <index_number>) and index_number starts at 1. "Cookie" from above would have the index value of 1.
+Get property by mui.getWidgetProperty("name_of_widget", "property_name")
 
 ### Toggle Switch - newToggleSwitch(...)
 Code snippet
@@ -245,4 +245,4 @@ Code snippet
 | `layer_4`| Circle area right |
 | `layer_5`| Circle used for toggle|
 
-Get property by mui.getWidgetProperty("name_of_widget", "property_name", <index_number>) and index_number starts at 1. "Cookie" from above would have the index value of 1.
+Get property by mui.getWidgetProperty("name_of_widget", "property_name")
