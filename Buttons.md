@@ -1,5 +1,4 @@
-
-`mui.getWidgetProperty("name_of_widget", "property_name")`
+Page contains widgets that are available in the library including example code and properties.
 
 ### Circle Button - newCircleButton(...)
 Code snippet
@@ -17,7 +16,7 @@ Code snippet
         fontColorSelected = { 0, 0, 0, 1 }, -- selected items
         columnColor = { 1, 1, 1, 1 }, -- background color for columns
         strokeColor = { 0.25, 0.75, 1, 1 }, -- the border color around widget
-        callBack = showDatePicker -- do not like wheel picker on native device.
+        callBack = nil -- put a real callback here
     })
 
 ### Properties
@@ -27,32 +26,39 @@ Code snippet
 | `object`| Base object to move the button by coordinate x, y|
 | `text`| Text of the button |
 | `layer_1` | Layer background of the button and base color
-Access by `mui.getWidgetProperty("name_of_widget", "property_name")`
+Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
 ### Icon Button - newIconButton(...)
+Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
 | `icon`| Icon of the button from the material font |
+Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
 ### Radio Button - newRadioButton(...)
+Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
 | `icon`| Icon of the button from the material font |
 | `label`| Text of button |
+Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
 ### Rect Button - newRectButton(...)
+Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
 | `text`| Text of the button |
 | `layer_1`| Layer background of the button and base color |
+Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
 ### Rounded Rect Button - newRoundedRectButton(...)
+Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -60,3 +66,4 @@ Access by `mui.getWidgetProperty("name_of_widget", "property_name")`
 | `text`| Text of the button |
 | `layer_1`| Layer shadow background of the button |
 | `layer_2`| Layer background of the button and base color |
+Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
