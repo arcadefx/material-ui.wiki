@@ -22,7 +22,7 @@ Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
-| `object`| Base object to move the button by coordinate x, y|
+| `object`| Base object to move the widget by coordinate x, y|
 | `icon` | The text button from material font |
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
@@ -52,7 +52,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `label` | The text text label above the field |
-| `object`| Base object to move the button by coordinate x, y|
+| `object`| Base object to move the widget by coordinate x, y|
 | `layer_1` | Layer which is clickable |
 | `layer_2` | Native text field |
 | `layer_3` | Fake text field |
@@ -83,7 +83,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `label` | The text text label above the field |
-| `object`| Base object to move the button by coordinate x, y|
+| `object`| Base object to move the widget by coordinate x, y|
 | `layer_1` | Layer which is clickable |
 | `layer_2` | Native text field |
 | `layer_3` | Fake text field |
@@ -118,7 +118,7 @@ Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
-| `object`| Base object to move the button by coordinate x, y|
+| `object`| Base object to move the widget by coordinate x, y|
 | `icon`| Icon of the button from the material font |
 | `label`| Text of button |
 
@@ -166,7 +166,7 @@ Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
-| `object`| Base object to move the button by coordinate x, y|
+| `object`| Base object to move the widget by coordinate x, y|
 | `label`| Text of button |
 | `layer_1`| Clickable area |
 | `layer_2`| Icon arrow from material font |
@@ -209,7 +209,7 @@ Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
-| `object`| Base object to move the button by coordinate x, y|
+| `object`| Base object to move the widget by coordinate x, y|
 | `layer_1`| Clickable area |
 | `layer_2`| Progress indicator |
 | `layer_3`| Draggable circle |
@@ -238,7 +238,7 @@ Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
-| `object`| Base object to move the button by coordinate x, y|
+| `object`| Base object to move the widget by coordinate x, y|
 | `layer_1`| Clickable area |
 | `layer_2`| Middle area rectangle |
 | `layer_3`| Circle area left |
