@@ -76,3 +76,48 @@ Code snippet
 | `text` | The text content |
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
+
+### Toast notification - newToast(...)
+Code snippet
+
+    local showToast = function()
+        mui.newToast({
+            name = "toast_demo",
+            text = "New Messages!",
+            radius = 20,
+            width = mui.getScaleVal(220),
+            height = mui.getScaleVal(50),
+            font = native.systemFont,
+            fontSize = mui.getScaleVal(24),
+            fillColor = { 0, 0, 0, 1 },
+            textColor = { 1, 1, 1, 1 },
+            top = mui.getScaleVal(80),
+            easingIn = 500,
+            easingOut = 500,
+            callBack = mui.actionForButton
+        })
+    end
+
+    mui.newRoundedRectButton({
+        name = "newToast",
+        text = "Show Toast",
+        width = mui.getScaleVal(200),
+        height = mui.getScaleVal(60),
+        x = mui.getScaleVal(160),
+        y = mui.getScaleVal(210),
+        font = native.systemFont,
+        textColor = { 1, 1, 1, 1 },
+        fillColor = { 0.63, 0.81, 0.181 },
+        radius = 10,
+        callBack = showToast
+    })
+
+### Properties
+
+| Property        | Short Description  |
+| ------------- | -----|
+| `object`| Base object to move the button by coordinate x, y|
+| `layer_1` | Layer background of button |
+| `text` | The text content |
+
+Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
