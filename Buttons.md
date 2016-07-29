@@ -60,38 +60,6 @@ Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
 ***
 
-### Radio Button - newRadioButton(...)
-Code snippet
-
-    mui.newRadioGroup({
-        name = "radio_demo",
-        width = mui.getScaleVal(30),
-        height = mui.getScaleVal(30),
-        x = mui.getScaleVal(120),
-        y = mui.getScaleVal(40),
-        layout = "horizontal",
-        labelFont = native.systemFont,
-        textColor = { 0, 0, 0 },
-        labelColor = { 0, 0, 0 },
-        callBack = mui.actionForRadioButton,
-        list = {
-            { key = "Cookie", value = "1", isChecked = false },
-            { key = "Fruit Snack", value = "2", isChecked = false },
-            { key = "Grape", value = "3", isChecked = true }
-        }
-    })
-
-### Properties
-
-| Property        | Short Description  |
-| ------------- | -----|
-| `object`| Base object to move the button by coordinate x, y|
-| `icon`| Icon of the button from the material font |
-| `label`| Text of button |
-Get property by `mui.getChildWidgetProperty("name_of_parent_widget", "property_name", <index_number>)` and index_number starts at 1. "Cookie" from above would have the index value of 1.
-
-***
-
 ### Rect Button - newRectButton(...)
 Code snippet
 
