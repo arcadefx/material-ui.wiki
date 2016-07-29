@@ -77,6 +77,8 @@ Code snippet
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
+***
+
 ### Toast notification - newToast(...)
 Code snippet
 
