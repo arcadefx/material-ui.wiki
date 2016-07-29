@@ -3,7 +3,7 @@
 
 ### Circle Button - newCircleButton(...)
 
-`    mui.newCircleButton({
+    mui.newCircleButton({
         name = "alice-button",
         text = "date_range",
         radius = mui.getScaleVal(46),
@@ -18,7 +18,7 @@
         strokeColor = { 0.25, 0.75, 1, 1 }, -- the border color around widget
         callBack = showDatePicker -- do not like wheel picker on native device.
     })
-`
+
 
 | Property        | Short Description  |
 | ------------- | -----|
