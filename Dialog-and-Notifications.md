@@ -68,7 +68,7 @@ Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
-| `object`| Base object to move the button by coordinate x, y|
+| `object`| Base object to move the widget by coordinate x, y|
 | `layer_1` | Layer background cover all of screen (darkened area) |
 | `layer_2` | Layer background of the shadow border |
 | `layer_3` | Layer background of the base background color |
@@ -116,7 +116,7 @@ Code snippet
 
 | Property        | Short Description  |
 | ------------- | -----|
-| `object`| Base object to move the button by coordinate x, y|
+| `object`| Base object to move the widget by coordinate x, y|
 | `layer_1` | Layer background of button |
 | `text` | The text content |
 
