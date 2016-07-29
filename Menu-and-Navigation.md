@@ -171,4 +171,4 @@ Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 | `text` | The icon text from material font |
 | `label` | The text if used and if together with icon it will show beneath |
 
-Get property by mui.getChildWidgetProperty("name_of_parent_widget", "property_name", <index_number>) and index_number starts at 1. "Cookie" from above would have the index value of 1.
+Get property by mui.getChildWidgetProperty("name_of_parent_widget", "property_name", <index_number>) and index_number starts at 1. "Home" from above would have the index value of 1.
