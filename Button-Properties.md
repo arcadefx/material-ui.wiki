@@ -34,5 +34,14 @@ Use the below methods to access the properties:
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
-| `icon`| Icon of the button from the material font |
-| `label`| Text of button |
+| `text`| Text of the button |
+| `layer_1`| Layer background of the button and base color |
+
+### Rounded Rect Button - newRoundedRectButton(...)
+
+| Property        | Short Description  |
+| ------------- | -----|
+| `object`| Base object to move the button by coordinate x, y|
+| `text`| Text of the button |
+| `layer_1`| Layer shadow background of the button |
+| `layer_2`| Layer background of the button and base color |
