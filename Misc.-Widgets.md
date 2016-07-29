@@ -44,6 +44,8 @@ Code snippet
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
+***
+
 ### Table view - newTableView(...)
 Code snippet
 
@@ -86,5 +88,7 @@ Code snippet
 | `object`| Base object to move the widget by coordinate x, y|
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
+
+***
 
 ### On Boarding - See onboard.lua for more information.
