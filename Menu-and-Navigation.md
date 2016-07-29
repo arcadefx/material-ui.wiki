@@ -37,6 +37,8 @@ Code snippet
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
+***
+
 ### Slide out Panel / Menu - newSlidePanel(...)
 Code snippet
 
@@ -124,6 +126,7 @@ For the *individual panel buttons* use:
 | `label` | Text content that sits to the right of the icon |
 M.getChildWidgetProperty(parentWidgetName, propertyName, index)
 
+***
 
 ### Toolbar - newToolbar(...)
 Code snippet
