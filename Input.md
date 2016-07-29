@@ -27,6 +27,8 @@ Code snippet
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
+***
+
 ### Text Box - newTextBox(...)
 Code snippet
 
@@ -61,6 +63,8 @@ Code snippet
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
+***
+
 ### Text Field - newTextField(...)
 Code snippet
 
@@ -91,6 +95,8 @@ Code snippet
 | `layer_5` | Line animated with fade in/out |
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
+
+***
 
 ### Radio Button Group - newRadioGroup(...)
 Code snippet
@@ -123,6 +129,8 @@ Code snippet
 | `label`| Text of button |
 
 Get property by mui.getChildWidgetProperty("name_of_parent_widget", "property_name", <index_number>) and index_number starts at 1. "Cookie" from above would have the index value of 1.
+
+***
 
 ### Select drop down - newSelect(...)
 Code snippet
@@ -174,6 +182,8 @@ Code snippet
 
 Get property by mui.getWidgetProperty("name_of_widget", "property_name")
 
+***
+
 ### Slider - newSlider(...)
 Code snippet
 
@@ -215,6 +225,8 @@ Code snippet
 | `layer_3`| Draggable circle |
 
 Get property by mui.getWidgetProperty("name_of_widget", "property_name")
+
+***
 
 ### Toggle Switch - newToggleSwitch(...)
 Code snippet
