@@ -12,7 +12,6 @@ Code snippet
         font = "MaterialIcons-Regular.ttf",
         textColor = { 1, 1, 1, 1 },
         fillColor = { 0.25, 0.75, 1, 1 },
-        strokeColor = { 0.25, 0.75, 1, 1 }, -- the border color around widget
         callBack = nil -- put a real callback here
     })
 
