@@ -28,6 +28,8 @@ Code snippet
 | `layer_1` | Layer background of the button and base color
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
+***
+
 ### Icon Button - newIconButton(...)
 Code snippet
 
@@ -54,6 +56,8 @@ Code snippet
 | `icon`| Icon of the button from the material font |
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
+***
+
 ### Radio Button - newRadioButton(...)
 Code snippet
 
@@ -64,6 +68,8 @@ Code snippet
 | `label`| Text of button |
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
+***
+
 ### Rect Button - newRectButton(...)
 Code snippet
 
@@ -73,6 +79,8 @@ Code snippet
 | `text`| Text of the button |
 | `layer_1`| Layer background of the button and base color |
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
+
+***
 
 ### Rounded Rect Button - newRoundedRectButton(...)
 Code snippet
