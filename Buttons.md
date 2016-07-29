@@ -84,7 +84,7 @@ Code snippet
 | `object`| Base object to move the button by coordinate x, y|
 | `icon`| Icon of the button from the material font |
 | `label`| Text of button |
-Get property by `mui.getChildWidgetProperty("name_of_parent_widget", "property_name", <index_number>)` and index_number starts at 1.  If I wanted "Cookie" about the index would be a value of 1.
+Get property by `mui.getChildWidgetProperty("name_of_parent_widget", "property_name", <index_number>)` and index_number starts at 1. "Cookie" from above would have the index value of 1.
 
 ***
 
