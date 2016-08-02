@@ -16,7 +16,7 @@ Code snippet
     }
     M.newText(textOptions)
 
-### Properties
+### Public Properties
 See the newText properties from Corona's newText.
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
@@ -39,5 +39,5 @@ Code snippet
     }
     M.newEmbossedText(textOptions)
 
-### Properties
+### Public Properties
 See the newEmbossedText properties from Corona's newEmbossedText.
