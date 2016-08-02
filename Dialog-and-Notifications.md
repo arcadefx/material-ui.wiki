@@ -64,7 +64,7 @@ Code snippet
         callBack = showDialog
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -114,7 +114,7 @@ Code snippet
         callBack = showToast
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
