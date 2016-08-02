@@ -28,7 +28,7 @@ Code snippet
         callBack = showSlidePanel2
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -103,7 +103,7 @@ Code snippet
         textAlign = "center",
         callBack = showSlidePanel -- do not like wheel picker on native device.
     })
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -156,7 +156,7 @@ Code snippet
         }
     })
 
-### Properties for the toolbar
+### Public Properties for the toolbar
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the widget by coordinate x, y|
@@ -165,7 +165,7 @@ Code snippet
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
-### Properties for the buttons
+### Public Properties for the buttons
 
 | Property        | Short Description  |
 | ------------- | -----|
