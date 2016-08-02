@@ -47,7 +47,7 @@ Code snippet
         callBack = showDatePicker
     })
 
-### Properties
+### Public Properties
 n/a at this time.
 
 ***
@@ -95,5 +95,5 @@ Code snippet
     })
 
 
-### Properties
+### Public Properties
 n/a at this time.
