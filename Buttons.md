@@ -15,7 +15,7 @@ Code snippet
         callBack = nil -- put a real callback here
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -46,7 +46,7 @@ Code snippet
         }
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -77,7 +77,7 @@ Code snippet
         } -- scene fun.lua
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -107,7 +107,7 @@ Code snippet
         callBack = showDialog
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
