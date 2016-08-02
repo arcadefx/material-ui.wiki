@@ -33,7 +33,7 @@ Code snippet
     timer.performWithDelay(3000, increaseMyProgressBar, 1)
     -- increaseMyProgressBar() -- will be queued if already processing an increase
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -81,7 +81,7 @@ Code snippet
         touchpointColor = { 0.4, 0.4, 0.4 },
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
