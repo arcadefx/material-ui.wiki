@@ -18,7 +18,7 @@ Code snippet
         callBack = mui.actionForCheckbox
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -49,7 +49,7 @@ Code snippet
         scrollView = scrollView
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -82,7 +82,7 @@ Code snippet
         callBack = mui.textfieldCallBack
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -120,7 +120,7 @@ Code snippet
         }
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -170,7 +170,7 @@ Code snippet
         },
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -215,7 +215,7 @@ Code snippet
         callBack = mui.sliderCallBack
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
@@ -246,7 +246,7 @@ Code snippet
         callBack = mui.actionForSwitch
     })
 
-### Properties
+### Public Properties
 
 | Property        | Short Description  |
 | ------------- | -----|
