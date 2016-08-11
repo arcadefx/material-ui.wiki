@@ -4,11 +4,13 @@ Page contains widgets that are available in the library including example code a
 Image buttons can be specified using a single image or two images for on/off states.
 
 Basic image button example or single image:
+
         image = {
             src = "button-sheet-demo@2x.png", -- source image file
         }
 
 Sprite sheet image button example using two images:
+
         image = {
             src = "button-sheet-demo@2x.png", -- source image file
             -- Below is optional if you have buttons on a sheet
