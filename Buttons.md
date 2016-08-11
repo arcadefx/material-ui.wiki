@@ -6,7 +6,7 @@ Image buttons can be specified using a single image or two images for on/off sta
 Basic image button example or single image:
 
         image = {
-            src = "button-sheet-demo@2x.png", -- source image file
+            src = "button.png", -- source image file
         }
 
 Sprite sheet image button example using two images:
