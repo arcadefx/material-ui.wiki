@@ -1,5 +1,30 @@
 Page contains widgets that are available in the library including example code and properties.
 
+### Image Button - include a form of the following to use sprite sheet image buttons in the below examples:
+        image = {
+            src = "button-sheet-demo@2x.png", -- source image file
+            -- Below is optional if you have buttons on a sheet
+            -- The 'sheetOptions' is directly from Corona sheets
+            sheetIndex = 1, -- which frame to show for image from sheet
+            touchIndex = 2, -- which frame to show for touch event
+            touchFadeAnimation = true, -- helpful with shadows
+            touchFadeAnimationSpeedOut = 500,
+            sheetOptions = {
+                -- The params below are required by Corona
+
+                width = 252,
+                height = 98,
+                numFrames = 2,
+
+                -- The params below are optional (used for dynamic image sheet selection)
+
+                sheetContentWidth = 504,  -- width of original 1x size of entire sheet
+                sheetContentHeight = 98  -- height of original 1x size of entire sheet
+
+            }
+        }
+
+
 ### Circle Button - newCircleButton(...)
 Code snippet
 
