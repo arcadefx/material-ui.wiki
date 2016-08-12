@@ -8,6 +8,8 @@ Page contains widgets that are available in the library including example code a
 -------------
 [Click to View Video](https://youtu.be/ZgdS6kIFnss) of Rounded outline buttons and rounded buttons.
 
+-------------
+
 ### Image Button
 Image buttons can be specified using a single image or two images for on/off states.
 
