@@ -1,5 +1,9 @@
 Page contains widgets that are available in the library including example code and properties. [Download](http://www.anedix.com/fileshare/buttons-example.zip) an example project using rounded buttons and outline buttons. 
 
+### Sample Screenshot
+-------------
+![Alt text](http://www.anedix.com/images/github/button-rounded-and-rounded-outline.png "Rounded Outline Buttons and Rounded Buttons")
+
 ### Image Button
 Image buttons can be specified using a single image or two images for on/off states.
 
