@@ -6,7 +6,7 @@ Page contains widgets that are available in the library including example code a
 
 ### Video Example
 -------------
-![Alt text](https://youtu.be/ZgdS6kIFnss "View Sample")
+[View](https://youtu.be/ZgdS6kIFnss)
 
 ### Image Button
 Image buttons can be specified using a single image or two images for on/off states.
