@@ -5,7 +5,7 @@ Page contains widgets that are available in the library including example code a
 ![Alt text](http://www.anedix.com/images/github/button-rounded-and-rounded-outline.png "Rounded Outline Buttons and Rounded Buttons")
 
 ### Video Example
-![Alt text](https://youtu.be/ZgdS6kIFnss "Rounded Outline Buttons and Rounded Buttons")
+![Alt text](https://youtu.be/ZgdS6kIFnss)
 
 ### Image Button
 Image buttons can be specified using a single image or two images for on/off states.
