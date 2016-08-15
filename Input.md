@@ -55,7 +55,7 @@ Code snippet
 | ------------- | -----|
 | `label` | The text text label above the field |
 | `object`| Base object to move the widget by coordinate x, y|
-| `value` | The value of the text field the user entered |
+| `value` | The value of the text box the user entered |
 | `layer_1` | Layer which is clickable |
 | `layer_2` | Native text field |
 | `layer_3` | Fake text field |
