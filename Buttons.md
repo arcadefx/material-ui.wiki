@@ -65,6 +65,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
+| `value` | value set by user |
 | `text`| Text of the button |
 | `layer_1` | Layer background of the button and base color |
 | `image` | Image of button when using images for buttons|
@@ -98,6 +99,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
+| `value` | value set by user |
 | `icon`| Icon of the button from the material font |
 | `image` | Image of button when using images for buttons|
 | `image_touch` | Image of button when user touches `image` above|
@@ -131,6 +133,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
+| `value` | value set by user |
 | `text`| Text of the button |
 | `layer_1`| Layer background of the button and base color |
 | `image` | Image of button when using images for buttons|
@@ -163,6 +166,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the button by coordinate x, y|
+| `value` | value set by user |
 | `text`| Text of the button |
 | `layer_1`| Layer shadow background of the button |
 | `layer_2`| Layer background of the button and base color |
