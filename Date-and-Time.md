@@ -50,7 +50,7 @@ Code snippet
 ### Public Properties
 | Property        | Short Description  |
 | ------------- | -----|
-| `value` | value input by user |
+| `value` | value input by user and returned as a table {day=,month=,year=} |
 
 ***
 
@@ -100,4 +100,5 @@ Code snippet
 ### Public Properties
 | Property        | Short Description  |
 | ------------- | -----|
-| `value` | value input by user |
+| `value` | value input by user and returned as a table {hour=,minute=,ampm=} |
+
