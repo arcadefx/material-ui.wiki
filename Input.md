@@ -24,6 +24,7 @@ Code snippet
 | ------------- | -----|
 | `object`| Base object to move the widget by coordinate x, y|
 | `icon` | The text button from material font |
+| `value` | value set by user |
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
@@ -127,6 +128,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the widget by coordinate x, y|
+| `value` | value set by user |
 | `icon`| Icon of the button from the material font |
 | `label`| Text of button |
 
@@ -177,6 +179,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the widget by coordinate x, y|
+| `value` | value set by user |
 | `label`| Text of button |
 | `layer_1`| Clickable area |
 | `layer_2`| Icon arrow from material font |
@@ -222,6 +225,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the widget by coordinate x, y|
+| `value` | value set by user |
 | `layer_1`| Clickable area |
 | `layer_2`| Progress indicator |
 | `layer_3`| Draggable circle |
@@ -253,6 +257,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the widget by coordinate x, y|
+| `value` | value set by user |
 | `layer_1`| Clickable area |
 | `layer_2`| Middle area rectangle |
 | `layer_3`| Circle area left |
