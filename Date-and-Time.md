@@ -48,7 +48,7 @@ Code snippet
     })
 
 ### Public Properties
-n/a at this time.
+| `value` | value input by user |
 
 ***
 
@@ -96,4 +96,4 @@ Code snippet
 
 
 ### Public Properties
-n/a at this time.
+| `value` | value input by user |
