@@ -48,6 +48,8 @@ Code snippet
     })
 
 ### Public Properties
+| Property        | Short Description  |
+| ------------- | -----|
 | `value` | value input by user |
 
 ***
@@ -96,4 +98,6 @@ Code snippet
 
 
 ### Public Properties
+| Property        | Short Description  |
+| ------------- | -----|
 | `value` | value input by user |
