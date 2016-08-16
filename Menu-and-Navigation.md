@@ -109,6 +109,7 @@ Code snippet
 | ------------- | -----|
 | `title` | The menu title |
 | `object`| Base object to move the widget by coordinate x, y|
+| `value` | value chosen by user |
 | `layer_1` | Layer of menu widget area |
 | `layer_2` | Right side area that is shaded and clickable |
 
@@ -160,6 +161,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the widget by coordinate x, y|
+| `value` | value chosen by user |
 | `layer_1` | Background |
 | `layer_2` | The bar slider |
 
