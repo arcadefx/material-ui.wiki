@@ -38,6 +38,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the widget by coordinate x, y|
+| `value` | value set by user |
 | `layer_1` | The background of the bar |
 | `layer_2` | The bar that gets increased/decreased (meter)  |
 | `label` | The progress text, not used at this time.  |
@@ -86,6 +87,7 @@ Code snippet
 | Property        | Short Description  |
 | ------------- | -----|
 | `object`| Base object to move the widget by coordinate x, y|
+| `value` | value set by user |
 
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
