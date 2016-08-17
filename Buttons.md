@@ -1,4 +1,6 @@
-Page contains widgets that are available in the library including example code and properties. [Download](http://www.anedix.com/fileshare/buttons-example.zip) an example project using rounded buttons and outline buttons.  Shadows can be applied to buttons and see "Shadow Properties" below for more information. 
+Page contains widgets that are available in the library including example code and properties. [Download](http://www.anedix.com/fileshare/buttons-example.zip) an example project using rounded buttons and outline buttons.
+
+Shadows can be applied to buttons and see "Shadow Properties" below for more information. 
 
 ### Sample Screenshot
 -------------
