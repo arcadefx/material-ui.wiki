@@ -173,3 +173,13 @@ Code snippet
 | `image` | Image of button when using images for buttons|
 | `image_touch` | Image of button when user touches `image` above|
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
+
+-------------
+
+### Shadow Properties (used during creation of newRectButton, newRoundedRectButton and newCircleButton)
+
+| Property        | Short Description  |
+| ------------- | -----|
+| `useShadow`| Boolean to enable or disable shadows for a button (default is disabled) |
+| `shadowSize` | Size of shadow, it will use defaults if this is not specified |
+| `shadowOpacity` | Level of opacity to use |
