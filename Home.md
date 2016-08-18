@@ -1,6 +1,6 @@
 Welcome to the material-ui wiki!
 
-# What is material-ui?
+# What is material-ui? <small>hello</small>
 
 material-ui is a loosely based Material UI module for Corona Labs SDK. It is written in Lua using the free edition of the SDK. The module will help build a UI based on Material Design.
 
