@@ -89,7 +89,6 @@ Code snippet
         y = mui.getScaleVal(40),
         font = "MaterialIcons-Regular.ttf",
         textColor = { 0.25, 0.75, 1, 1 },
-        textAlign = "center",
         callBack = mui.actionSwitchScene,
         callBackData = {
             sceneDestination = "onboard", -- this is another scene file to go to minus the .lua
@@ -104,8 +103,6 @@ Code snippet
 | `object`| Base object to move the button by coordinate x, y|
 | `value` | value set by user |
 | `icon`| Icon of the button from the material font |
-| `image` | Image of button when using images for buttons|
-| `image_touch` | Image of button when user touches `image` above|
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
 ***
