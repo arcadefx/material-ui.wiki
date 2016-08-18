@@ -70,8 +70,6 @@ Code snippet
 | `value` | value set by user |
 | `text`| Text of the button |
 | `layer_1` | Layer background of the button and base color |
-| `image` | Image of button when using images for buttons|
-| `image_touch` | Image of button when user touches `image` above|
 | `shadow` | Shadow of button when shadows are enabled |
 Get property by `mui.getWidgetProperty("name_of_widget", "property_name")`
 
